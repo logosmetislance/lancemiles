@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lance Miles — Coach · Writer · Builder</title>
+  <meta name="description" content="One link for everything I do." />
+  <link rel="icon" type="image/jpeg" href="assets/images/lm-logo.jpg" />
+  <link rel="apple-touch-icon" href="assets/images/lm-logo.jpg" />
+
+  <!-- Social & iMessage Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://lancemiles.com/" />
+  <meta property="og:title" content="Lance Miles" />
+  <meta property="og:description" content="One link for everything I do." />
+  <meta property="og:image" content="https://lancemiles.com/assets/images/lm-logo.jpg" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Lance Miles" />
+  <meta name="twitter:description" content="One link for everything I do." />
+  <meta name="twitter:image" content="https://lancemiles.com/assets/images/lm-logo.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css?v=20261224x" />
+</head>
+<body>
+  <!-- Ambient Cosmos Canvas, Grid & Interactive Cursor Aura -->
+  <canvas id="cosmos-canvas" class="cosmos-canvas" aria-hidden="true"></canvas>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="cursor-aura" id="cursor-aura" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Hidden Starlight Margin Quotes (revealed only on cursor hover) -->
+  <div class="cosmos-quotes" id="cosmos-quotes" aria-hidden="true">
+    <blockquote class="cosmos-quote cosmos-quote--left-top">
+      <span class="cosmos-quote-star">&#10022;</span>
+      <p>&ldquo;Treat a man as he is and he will remain as he is. Treat a man as he could be and he will become what he should be.&rdquo;</p>
+      <cite>&mdash; Ralph Waldo Emerson</cite>
+    </blockquote>
+
+    <blockquote class="cosmos-quote cosmos-quote--left-bottom">
+      <span class="cosmos-quote-star">&#10022;</span>
+      <p>&ldquo;I am seeking, I am striving, I am in it with all my heart.&rdquo;</p>
+      <cite>&mdash; Vincent van Gogh</cite>
+    </blockquote>
+
+    <blockquote class="cosmos-quote cosmos-quote--right-top">
+      <span class="cosmos-quote-star">&#10022;</span>
+      <p>&ldquo;Dwell on the beauty of life. Watch the stars, and see yourself running with them.&rdquo;</p>
+      <cite>&mdash; Marcus Aurelius</cite>
+    </blockquote>
+
+    <blockquote class="cosmos-quote cosmos-quote--right-bottom">
+      <span class="cosmos-quote-star">&#10022;</span>
+      <p>&ldquo;He stretches out the north over empty space; He hangs the earth on nothing.&rdquo;</p>
+      <cite>&mdash; Job 26:7</cite>
+    </blockquote>
+  </div>
+
+  <main class="shell">
+    <!-- Main Modular Bento Grid -->
+    <section class="bento-grid" aria-label="Lance Miles Hub">
+
+      <!-- TILE 1: IDENTITY / HERO -->
+      <article class="bento-tile tile-identity">
+        <div class="identity-top">
+          <div class="identity-avatars">
+            <div class="logo-ring avatar-ring">
+              <img src="assets/images/lance-avatar.jpg" alt="Lance Miles" class="identity-logo identity-portrait" />
+            </div>
+            <div class="logo-ring">
+              <img src="assets/images/lm-logo.jpg" alt="Lance Miles Mark" class="identity-logo" />
+            </div>
+          </div>
+        </div>
+
+        <div class="identity-main">
+          <h1 class="identity-name">Lance Miles</h1>
+          <p class="identity-line">
+            Everything I build, coach, and believe in — all in one place.
+          </p>
+        </div>
+
+        <div class="identity-actions">
+          <a href="#contact" class="btn-solid" data-open-calendar>Schedule a Call</a>
+          <a href="#branches" class="btn-ghost" data-expand-branches>Explore Branches</a>
+        </div>
+      </article>
+
+      <!-- TILE 2: ABOUT (Row 1 Right — 7 cols with Editorial Photo) -->
+      <article class="bento-tile tile-about" id="about">
+        <div class="tile-header">
+          <div class="tile-title-group">
+            <h2 class="tile-title">ABOUT</h2>
+          </div>
+        </div>
+
+        <div class="about-split">
+          <div class="about-copy">
+            <blockquote class="identity-quote about-quote">
+              &ldquo;So in everything, do to others what you would have them do to you...&rdquo;
+              <cite>Matthew 7:12</cite>
+            </blockquote>
+            <p class="about-body">
+              Being a coach's son put me on a field early, and my path through The Woodlands HS, Kansas State, Sam Houston State, and the Texas Rangers organization let me play for and coach alongside some of the sharpest men in the game. Just as important has been what I've learned from every athlete and family I've worked with — especially through my time immersed in Latin and Asian baseball cultures. Today I bring those lessons into athlete development, <em>Logos Metis</em>, natural approaches to health, and tools designed to help people play the long game and optimize their development path.
+            </p>
+          </div>
+
+          <button type="button" class="about-photo-frame" id="about-photo-trigger" aria-label="View full photo">
+            <img src="assets/images/about-rangers-bus.jpg" alt="Lance Miles with Texas Rangers players on the team bus" class="about-photo-img" />
+          </button>
+        </div>
+      </article>
+
+      <!-- TILE 3: BRANCHES (Row 2 Left — 7 cols, Single-Card 2s Carousel + Expand All) -->
+      <article class="bento-tile tile-branches" id="branches">
+        <div class="tile-header">
+          <div class="tile-title-group">
+            <h2 class="tile-title">BRANCHES</h2>
+            <span class="tile-count" id="branches-count">7</span>
+          </div>
+          <div class="posts-header-actions">
+            <div class="carousel-controls" id="branch-carousel-controls">
+              <button type="button" class="icon-btn" id="branch-prev" aria-label="Previous branch">&#8592;</button>
+              <button type="button" class="icon-btn" id="branch-next" aria-label="Next branch">&#8594;</button>
+            </div>
+            <button type="button" class="expand-btn" id="branches-expand-btn" aria-expanded="false">
+              See All
+            </button>
+          </div>
+        </div>
+
+        <!-- Single-Branch Carousel View (2s auto-rotate, pause on hover) -->
+        <div class="branches-carousel-wrap" id="branches-carousel-wrap">
+          <div class="branch-slide-stage" id="branch-slide-stage"></div>
+          <div class="carousel-footer">
+            <div class="carousel-dots" id="branch-carousel-dots" role="tablist" aria-label="Branch slides"></div>
+          </div>
+        </div>
+
+        <!-- Expanded Full 6-Branch Grid View -->
+        <div class="branches-expanded-wrap" id="branches-expanded-wrap" hidden>
+          <div class="branches-grid" id="branches-grid"></div>
+        </div>
+      </article>
+
+      <!-- TILE 4: POSTS (Row 2 Right — Carousel + Expandable Full List) -->
+      <article class="bento-tile tile-posts" id="posts">
+        <div class="tile-header">
+          <div class="tile-title-group">
+            <h2 class="tile-title">POSTS</h2>
+            <span class="tile-count" id="posts-count">0</span>
+          </div>
+          <div class="posts-header-actions">
+            <div class="carousel-controls" id="carousel-controls">
+              <button type="button" class="icon-btn" id="post-prev" aria-label="Previous post">&#8592;</button>
+              <button type="button" class="icon-btn" id="post-next" aria-label="Next post">&#8594;</button>
+            </div>
+            <button type="button" class="expand-btn" id="posts-expand-btn" aria-expanded="false">
+              See All
+            </button>
+          </div>
+        </div>
+
+        <!-- Carousel View -->
+        <div class="posts-carousel-wrap" id="posts-carousel-wrap">
+          <div class="post-slide" id="post-slide"></div>
+          <div class="carousel-footer">
+            <div class="carousel-dots" id="carousel-dots" role="tablist" aria-label="Post slides"></div>
+          </div>
+        </div>
+
+        <!-- Expanded Full List View -->
+        <div class="posts-expanded-wrap" id="posts-expanded-wrap" hidden>
+          <div class="posts-filter-bar">
+            <input type="search" id="posts-search" class="posts-search-input" placeholder="Search posts..." aria-label="Search posts" />
+          </div>
+          <div class="posts-full-list" id="posts-full-list"></div>
+        </div>
+      </article>
+
+      <!-- TILE 5: CONTACT (Row 3 Left — Direct Email + Collapsible Inline Google Calendar) -->
+      <article class="bento-tile tile-contact" id="contact">
+        <div class="tile-header">
+          <div class="tile-title-group">
+            <h2 class="tile-title">CONTACT</h2>
+          </div>
+        </div>
+
+        <div class="contact-top-row">
+          <div class="contact-email-card">
+            <span class="contact-label">Direct Email &amp; Contact Card</span>
+            <div class="contact-card-row">
+              <a href="mailto:lance@logosmetis.co" class="contact-email-link" id="contact-email-link">lance@logosmetis.co</a>
+              <div class="contact-email-actions">
+                <button type="button" class="copy-email-btn" id="copy-email-btn">Copy</button>
+                <button type="button" class="copy-email-btn save-contact-btn" id="save-contact-btn">Save Contact</button>
+              </div>
+            </div>
+          </div>
+          <div class="contact-list-card">
+            <span class="contact-label">Free Email List</span>
+            <form class="contact-card-row free-list-form" id="free-list-form" novalidate>
+              <input type="email" id="free-list-email" class="free-list-input" placeholder="Enter your email..." autocomplete="email" required aria-label="Email address for free list" />
+              <button type="submit" class="btn-solid free-list-btn" id="free-list-btn">Join Free</button>
+            </form>
+            <p class="free-list-status" id="free-list-status" aria-live="polite" hidden></p>
+          </div>
+          <div class="contact-call-card" id="schedule-call-anchor">
+            <span class="contact-label">Phone Call</span>
+            <div class="contact-card-row">
+              <p class="contact-call-sub">Pick an open time to connect directly.</p>
+              <button type="button" class="btn-solid schedule-toggle-btn" id="schedule-toggle-btn" aria-expanded="false" aria-controls="calendar-drawer">
+                Schedule a Call
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="calendar-drawer" id="calendar-drawer" hidden>
+          <div class="calendar-drawer-bar">
+            <span class="calendar-drawer-label">SELECT A TIME &bull; PHONE CALL</span>
+            <button type="button" class="expand-btn" id="calendar-collapse-btn">Collapse</button>
+          </div>
+          <div class="calendar-frame-card">
+            <!-- Google Calendar Appointment Scheduling begin -->
+            <iframe
+              id="gcal-iframe"
+              data-src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0TE89fVj-Ps4w4ypc7TPFyNUsm_0vAtIPh6MG5eGZbsPXHGMfxM8dURW7PgLZ3eNhV-Vqn--Oh?gv=true"
+              style="border: 0"
+              width="100%"
+              height="680"
+              frameborder="0"
+              title="Schedule a Call with Lance Miles"
+            ></iframe>
+            <!-- end Google Calendar Appointment Scheduling -->
+          </div>
+        </div>
+      </article>
+
+      <!-- TILE 6: SOCIAL (Row 3 Right) -->
+      <article class="bento-tile tile-social" id="social">
+        <div class="tile-header">
+          <div class="tile-title-group">
+            <h2 class="tile-title">SOCIAL</h2>
+          </div>
+        </div>
+
+        <div class="social-grid" id="social-grid"></div>
+      </article>
+    </section>
+
+    <footer class="site-footer">
+      <span>&copy; <span id="year">2026</span> Lance Miles &bull; lancemiles.com</span>
+      <span class="footer-motto">All Glory to God</span>
+    </footer>
+  </main>
+
+  <!-- Post Reader Modal -->
+  <div class="reader-overlay" id="reader-overlay" role="dialog" aria-modal="true" aria-labelledby="reader-title" hidden>
+    <div class="reader-card">
+      <div class="reader-header">
+        <div class="reader-meta" id="reader-meta"></div>
+        <button type="button" class="icon-btn" id="reader-close" aria-label="Close post">&times;</button>
+      </div>
+      <h2 class="reader-title" id="reader-title"></h2>
+      <div class="reader-body" id="reader-body"></div>
+      <div class="reader-footer" id="reader-footer"></div>
+    </div>
+  </div>
+
+  <!-- Photo Lightbox Modal -->
+  <div class="lightbox-overlay" id="lightbox-overlay" role="dialog" aria-modal="true" aria-label="Photo preview" hidden>
+    <button type="button" class="icon-btn lightbox-close" id="lightbox-close" aria-label="Close photo">&times;</button>
+    <img src="" alt="" class="lightbox-img" id="lightbox-img" />
+  </div>
+
+  <script src="assets/js/posts.js?v=20261224x"></script>
+  <script src="assets/js/main.js?v=20261224x"></script>
+</body>
+</html>

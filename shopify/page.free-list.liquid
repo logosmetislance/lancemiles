@@ -1,0 +1,197 @@
+{% layout none %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Email List — Lance Miles | Logos Metis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #000000;
+      color: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+    .lm-wrap {
+      width: 100%;
+      max-width: 500px;
+      background: radial-gradient(circle at 0% 0%, rgba(34, 197, 94, 0.14), transparent 55%), #0b0b0d;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 24px;
+      padding: 2.25rem 2rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+    }
+    .lm-eyebrow {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: #4ade80;
+      margin-bottom: 0.75rem;
+    }
+    h1 {
+      font-size: 2rem;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 0.75rem;
+    }
+    .lm-sub {
+      font-size: 0.92rem;
+      color: #a1a1aa;
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+    .lm-field {
+      width: 100%;
+      background: #000000;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 999px;
+      padding: 0.85rem 1.15rem;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.95rem;
+      outline: none;
+      margin-bottom: 0.85rem;
+    }
+    .lm-field:focus {
+      border-color: #22c55e;
+    }
+    .lm-btn {
+      width: 100%;
+      background: #22c55e;
+      color: #050605;
+      border: none;
+      border-radius: 999px;
+      padding: 0.88rem 1.35rem;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .lm-btn:hover {
+      background: #4ade80;
+      transform: translateY(-1px);
+    }
+    .lm-success {
+      background: rgba(34, 197, 94, 0.12);
+      border: 1px solid rgba(34, 197, 94, 0.45);
+      border-radius: 14px;
+      padding: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+    .lm-success strong {
+      display: block;
+      color: #4ade80;
+      font-size: 1.05rem;
+      margin-bottom: 0.35rem;
+    }
+    .lm-success p {
+      font-size: 0.88rem;
+      color: #e4e4e7;
+      line-height: 1.55;
+    }
+    .lm-errors {
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(239, 68, 68, 0.45);
+      color: #fca5a5;
+      border-radius: 12px;
+      padding: 0.85rem 1rem;
+      font-size: 0.85rem;
+      margin-bottom: 1rem;
+    }
+    .lm-divider {
+      height: 1px;
+      background: rgba(255, 255, 255, 0.1);
+      margin: 1.5rem 0 1.25rem;
+    }
+    .lm-upsell {
+      font-size: 0.82rem;
+      color: #a1a1aa;
+      line-height: 1.55;
+    }
+    .lm-upsell a {
+      color: #4ade80;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .lm-upsell a:hover { text-decoration: underline; }
+    .lm-back {
+      display: inline-block;
+      margin-top: 1.1rem;
+      font-size: 0.8rem;
+      color: #71717a;
+      text-decoration: none;
+    }
+    .lm-back:hover { color: #ffffff; }
+  </style>
+</head>
+<body>
+  <main class="lm-wrap">
+    <span class="lm-eyebrow">LOGOS METIS &bull; FREE LIST</span>
+    <h1>Join the Free List.</h1>
+    <p class="lm-sub">
+      Get free notes, new posts, and early previews of upcoming YouTube classes from Lance Miles. Zero spam.
+    </p>
+
+    {% form 'customer', id: 'lm-free-list-form' %}
+      {% if form.posted_successfully? %}
+        <div class="lm-success">
+          <strong>You're on the list.</strong>
+          <p>Thanks for joining — watch your inbox for new notes and upcoming YouTube class previews.</p>
+        </div>
+      {% else %}
+        {% if form.errors %}
+          <div class="lm-errors">
+            {{ form.errors | default_errors }}
+          </div>
+        {% endif %}
+
+        <!-- Tagged free-list only (never grants paid 'lifer' access) -->
+        <input type="hidden" name="contact[tags]" value="free-list,newsletter" />
+
+        <input
+          type="email"
+          name="contact[email]"
+          id="lm-free-email"
+          class="lm-field"
+          placeholder="Enter your email..."
+          autocomplete="email"
+          required
+          value="{% if form.email %}{{ form.email }}{% endif %}"
+        />
+
+        <button type="submit" class="lm-btn">Confirm &amp; Join Free</button>
+      {% endif %}
+    {% endform %}
+
+    <div class="lm-divider"></div>
+    <p class="lm-upsell">
+      Want the full exclusive newsletter &amp; private YouTube class premieres?
+      <a href="/products/lifer-package">Become a LIFER &rarr;</a>
+    </p>
+    <a href="https://lancemiles.com" class="lm-back">&larr; Back to lancemiles.com</a>
+  </main>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var prefill = params.get('email');
+      var input = document.getElementById('lm-free-email');
+      if (prefill && input && !input.value) {
+        input.value = prefill.trim();
+      }
+    })();
+  </script>
+</body>
+</html>
